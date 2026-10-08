@@ -1,0 +1,20 @@
+{
+  "camera_index": 0,
+  "idle_fps": 5,
+  "active_fps": 15,
+  "motion_sensitivity": 800,
+  "person_confidence": 0.5,
+  "zone": null,
+  "cooldown_seconds": 60,
+  "persistence_frames": 5,
+  "clip_seconds": 8,
+  "pre_roll_seconds": 5,
+  "mic_threshold_db": -40,
+  "retention_days": 7,
+  "evidence_dir": "evidence",
+  "watching_seconds": 4,
+  "recheck_seconds": 1.0,
+  "exclude_owner": true,
+  "audio_enabled": true,
+  "yolo_model": "yolov8n.pt"
+}

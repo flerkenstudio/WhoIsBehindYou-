@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+events.db
+zone.json
+yolov8n.pt
+evidence/*
+!evidence/.gitkeep
+build/
+dist/
+*.spec
